@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Attach yard and flock photos to your patrol records.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Take photos of pest zones, keets and nests for your records.</string>
+</dict>
+</plist>
